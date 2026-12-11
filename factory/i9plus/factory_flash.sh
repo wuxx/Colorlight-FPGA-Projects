@@ -11,6 +11,7 @@ function onCtrlC () {
 succ_count=0
 fail_count=0
 
+source ../../tools/env.sh
 target_image=../../demo/i9plus/blinky_10.bit
 
 while [ 1 ]; do
