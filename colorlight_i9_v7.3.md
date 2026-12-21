@@ -18,7 +18,7 @@
 ![bottom](https://github.com/wuxx/Colorlight-FPGA-Projects/blob/master/doc/i9-v7.3-bottom.jpg)
 ## Ext-Board
 ![ext-board](https://github.com/wuxx/Colorlight-FPGA-Projects/blob/master/doc/i9-v7.3-2.jpg)
-![ext-board-pinout](https://github.com/wuxx/Colorlight-FPGA-Projects/blob/master/doc/i9_v7.3_pinout.png)
+![ext-board-pinout](https://github.com/wuxx/Colorlight-FPGA-Projects/blob/master/doc/i9-v7.3-extboard-pinout.png)
 
 ### Component
 - FPGA  
